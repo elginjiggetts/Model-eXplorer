@@ -2,64 +2,84 @@
 
 Public Windows downloads of [Model eXplorer](https://github.com/elginjiggetts/Model-eXplorer/releases).
 
-## Latest release: v1.8.6
+## Latest release: v1.9.2
 
-**[Download the one-click installer (Model_eXplorer_Setup.exe)](https://github.com/elginjiggetts/Model-eXplorer/releases/latest/download/Model_eXplorer_Setup.exe)**
+**[Download the one-click installer (Model_eXplorer_Setup.exe)](https://github.com/elginjiggetts/Model-eXplorer/releases/latest/download/Model_eXplorer_Setup.exe)** (811,520 bytes)
 
 Run it and it downloads everything, installs Model eXplorer, and adds Start menu and Desktop shortcuts. No 7-Zip needed. Windows may show a blue "Windows protected your PC" screen because the installer is not code-signed: click **More info**, then **Run anyway**.
 
-**Release page:** https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.8.6
+**Release page:** https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.9.2
 
 ### Manual download (split parts)
 
-The build is split into 6 parts because of GitHub's 2 GB per-file limit. Download **every part** (and optionally `SHA256SUMS.txt`) into the same folder:
+The build is split into 7 parts because of GitHub's 2 GB per-file limit (12,113,407,770 bytes, about 12.1 GB in total). Download **every part** (and optionally `SHA256SUMS.txt`) into the same folder:
 
-- [Model_eXplorer_v1.8.6.7z.001](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/Model_eXplorer_v1.8.6.7z.001) (1,992,294,400 bytes)
-- [Model_eXplorer_v1.8.6.7z.002](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/Model_eXplorer_v1.8.6.7z.002) (1,992,294,400 bytes)
-- [Model_eXplorer_v1.8.6.7z.003](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/Model_eXplorer_v1.8.6.7z.003) (1,992,294,400 bytes)
-- [Model_eXplorer_v1.8.6.7z.004](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/Model_eXplorer_v1.8.6.7z.004) (1,992,294,400 bytes)
-- [Model_eXplorer_v1.8.6.7z.005](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/Model_eXplorer_v1.8.6.7z.005) (1,992,294,400 bytes)
-- [Model_eXplorer_v1.8.6.7z.006](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/Model_eXplorer_v1.8.6.7z.006) (1,692,156,953 bytes)
-- [SHA256SUMS.txt](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.8.6/SHA256SUMS.txt)
+- [Model_eXplorer_v1.9.2.7z.001](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.001) (1,992,294,400 bytes)
+- [Model_eXplorer_v1.9.2.7z.002](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.002) (1,992,294,400 bytes)
+- [Model_eXplorer_v1.9.2.7z.003](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.003) (1,992,294,400 bytes)
+- [Model_eXplorer_v1.9.2.7z.004](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.004) (1,992,294,400 bytes)
+- [Model_eXplorer_v1.9.2.7z.005](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.005) (1,992,294,400 bytes)
+- [Model_eXplorer_v1.9.2.7z.006](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.006) (1,992,294,400 bytes)
+- [Model_eXplorer_v1.9.2.7z.007](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/Model_eXplorer_v1.9.2.7z.007) (159,641,370 bytes)
+- [SHA256SUMS.txt](https://github.com/elginjiggetts/Model-eXplorer/releases/download/v1.9.2/SHA256SUMS.txt)
 
 ### Extract and run
 
 1. Install [7-Zip](https://www.7-zip.org/) (or WinRAR) if you do not already have it.
-2. Keep all six parts in the same folder. Do not rename them.
-3. Right-click `Model_eXplorer_v1.8.6.7z.001` and choose **7-Zip -> Extract Here** (or run `7z x Model_eXplorer_v1.8.6.7z.001`).
-4. Run `Windows\Model_eXplorer_v1.8.6.exe`.
+2. Keep all seven parts in the same folder. Do not rename them.
+3. Right-click `Model_eXplorer_v1.9.2.7z.001` and choose **7-Zip -> Extract Here** (or run `7z x Model_eXplorer_v1.9.2.7z.001`).
+4. Run `Windows\Model_eXplorer_v1.9.2.exe`.
 
 ### SHA256 checksums
 
 ```
-2780dc11a8d8f7de19ba1cac796512ee145a499ad2f0910f53700808d2848282  Model_eXplorer_v1.8.6.7z.001
-d15c25bff1777403349fc02115e63e84a13a9f15f536e13cecb02cb30b057122  Model_eXplorer_v1.8.6.7z.002
-f94d825ee1151207166ddc1da922deed24c102084b584e0b60451fa8419796fc  Model_eXplorer_v1.8.6.7z.003
-042d9225c9be23ed7a8f63eb9e18dd7019aa75151228213fc74e0bd8e55b14a9  Model_eXplorer_v1.8.6.7z.004
-142fe2409099d3d024b0dd69ce6a940f470886002a835e916826c407a841d61b  Model_eXplorer_v1.8.6.7z.005
-6bb80b8748ffcdb10245091886a206eb67b03b2c9b41d4504ebfaa38087b19d7  Model_eXplorer_v1.8.6.7z.006
+343f931d223cea59e5e721243148911658e7b739e79e9bc3a394b38c3110af6d  Model_eXplorer_v1.9.2.7z.001
+8aaf0b1b334acba40f5888e51712fb7602a2137831c7faa61b3881ee66c1dc21  Model_eXplorer_v1.9.2.7z.002
+533c3a6dc59001d883deeba241a2f71b38b08d715e479ed4945fe236ec84bc6f  Model_eXplorer_v1.9.2.7z.003
+5f571950fa59feaff097a4b1eeac0ece9545fc8f6f517597bf7a3cfb5b67be46  Model_eXplorer_v1.9.2.7z.004
+cfe32e229ffdc14b7be7323bd2f3b59cc94c7e8c2a393fb3d092038bac622f0f  Model_eXplorer_v1.9.2.7z.005
+5819f241c900d5187fed8f0ad394c321396dea30c363dc0209eec56a1a6a4917  Model_eXplorer_v1.9.2.7z.006
+255ea1ef0ff941ba109a2cc3f6875598ffeb3eca7209f8bdfa5151352f2c4489  Model_eXplorer_v1.9.2.7z.007
 ```
 
-## What's new in v1.8.6 (since v1.8.5b)
+## What's new in v1.9.2 (since v1.9.1)
 
-- **Games tab:** new Games tab on Select Model, with a GAME badge on game tiles. Demo Drop and Pulled Over ship with every install and are free to play.
-- **Game posters:** game tiles show their real posters and the short names "Demo Drop" and "Pulled Over". A VIEW button opens the poster full screen, and a HIGH SCORE button opens the top-20 list and your total.
-- **Scoring:** scores are saved locally (Documents\ModelExplorer\Scores\scores.json) and online. Runs played offline are queued and sent later. Character Select shows your total points in the upper right.
-- **Edit Model on games** opens the real 3D level editor. Saving updates the game and Play reloads it.
-- **Reachability check** at run time moves pieces the player can't reach (up to 20 m).
-- **Sidewalk crowd** near roads in the games (superheroes and rappers excluded).
-- **Pulled Over driving:** a single readable speedometer that uses the real speed, a minimap with the venue, a bigger direction arrow and a venue beacon. The car freezes on Busted, Game Over and a win, is blocked by walls, and sets itself upright after a flip. Helper pieces are hidden during play.
-- **5 new cars now drive and steer** (Lamborghini, Limo, Sprinter, Cybertruck, Range Rover).
-- **Pac's 7/8/9 social moves fixed** (talking and kissing now line up with the other person).
-- **Two editions:** free "Model eXplorer" (play the shipped games and explore models) and "Model eXplorer PLUS" (trial or subscription: create, import and edit). Locked features show a "Requires Model eXplorer PLUS" prompt.
-- **UI fixes:** 8 tabs fit on Select Model, tile names are no longer cut off, and black game thumbnails are fixed.
+### Combat, Health & Defense
+- **Health Bars & 5-Second Knockouts:** Every player now has a `100 / 100` Play Mode health bar at top-center, plus floating overhead health bars on remote players and nearby/damaged NPCs. Punches (`F1`/`F2`, 18 HP) and kicks (`F3`/`F4`, 25 HP) trigger directional got-hit reactions; at 0 HP the character is knocked out and stays down for 5 seconds before standing back up at full health with brief immunity.
+- **Block & Dodge:** Hold **F5** (or click **Block [F5]**) to raise a boxing guard that blocks incoming punches and kicks for 0 damage; press **F10** (or click **Dodge [F10]**) to sidestep/duck with invulnerability frames. Both sync across players in multiplayer.
+- **Knockout Drops:** Knocked-out characters automatically drop all equipped accessories (Right Hand, Left Hand, Head) and any held basketball onto the ground where any player can pick them up.
 
-Known rough edges: Pulled Over has no roadblocks yet; game pieces use simple shapes for now.
+### Accessories & Live Drop/Pickup
+- **Live Play Mode Drop & Pick Up:** Press **F12** (or click **Accessories [F12]**) to drop any equipped accessory onto the ground; walk within 2.4 m and press **F** (or click **Pick Up**) to pick up your own or another player's dropped accessory (Host/Join multiplayer synced).
+- **Placement, Saved Defaults & Favorites:** Adjust Move, Rotate, and Scale in Edit Mode and Choose Character, with **Save Default**, **Set Standard (All)**, **★ Saved** favorites, and **Reset / Factory / Clear Default** saved to `Documents\ModelExplorer\accessory_defaults.json`.
+- **Full-Detail Accessory Meshes & PBR Materials:** Rebuilt full-detail meshes for Headphones, Champagne Bottle (all 5 material slots), and Purse with strap.
 
-See the [v1.8.6 release notes](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.8.6) for details.
+### Play Mode Action Picker & Greetings
+- **Proximity Action Picker:** Compact on-screen action card that appears automatically when you walk near another character, vehicle, seat, basketball, or hoop. Hold **Alt** to unlock the cursor and click buttons, or use the shown hotkeys.
+- **Action Suggestions Toggle:** Turn the proximity action picker and nearby Help Up prompt on or off anytime in **Options -> General -> Display** (on by default, persisted in `ui_prefs.json`).
+- **Synchronized Greetings:** Tap **U** to replay your last greeting or hold **U + 1–5** (Fist Bump, Handshake, High Five, Dap Up, Dap & Shoulder Bump) across Meshy characters, with reliable physical-key fallback.
+
+### Basketball Dribbling
+- **Switch Hand (`Q`):** Swap between right-hand and left-hand dribbling.
+- **Directional Crossover (`K`):** Cross right-to-left or left-to-right and continue dribbling with the other hand.
+- **Between the Legs (`Z`):** Toggle continuous back-and-forth between-the-legs dribbling across UE, Mixamo, Meshy, and MetaHuman rigs.
+
+### Characters, Vehicles, Level & Stability
+- **Character Scale Adjuster:** Resize characters directly on Choose Character (saved to `player_char_scales.json`).
+- **Respawn:** Press **M** to respawn your character.
+- **Mixamo Sitting:** Mixamo characters can now sit.
+- **Vehicles:** Added the **NYC Ambulance**, and you can now drive any placed car.
+- **Character Rig Fixes & Retargeted Clips:** Rig fixes for Goon, Kim, Cease, Suge, and Meshy characters, plus 66 retargeted animation clips.
+- **Quad Recording Studios:** Open elevator bank (6 cabs) with finished walls.
+- **Input Fixes:** Fixed **U** greeting and **Alt+Click** cursor/click input.
+- **Stability:** Fixed a crash on exit.
+
+See the [v1.9.2 release notes](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.9.2) for details.
 
 ## Earlier releases
 
+- [v1.9.1](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.9.1)
+- [v1.8.6](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.8.6)
 - [v1.8.5b](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.8.5b)
 - [v1.8.4](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.8.4)
 - [v1.8.2](https://github.com/elginjiggetts/Model-eXplorer/releases/tag/v1.8.2)
